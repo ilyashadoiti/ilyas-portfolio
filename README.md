@@ -1,6 +1,8 @@
 # Ilyas Hadoiti — Portfolio 2027
 
-An independently authored, client-side React portfolio preview for Ilyas Hadoiti. It includes six interactive conceptual business websites and a separate link to the actual URRIGHTCHOICE project. None of the fictional businesses is a client or a live merchant. The preview is not yet deployed.
+An independently authored, client-side React portfolio preview for Ilyas Hadoiti. It includes six interactive conceptual business websites and a separate link to the actual URRIGHTCHOICE project. None of the fictional businesses is a client or a live merchant. The portfolio is deployed as a public GitHub Pages demonstration.
+
+**[View the live portfolio](https://ilyashadoiti.github.io/ilyas-portfolio/)**
 
 ## Run locally
 
@@ -45,6 +47,8 @@ python tests/smoke.py
 ```
 The smoke script uses an available Chromium (or Playwright's installed Chromium) against a local HTTP server, checks every main interaction, verifies zero runtime JS errors, tests desktop and phone layouts, and writes screenshots into `tests/preview/`. No external traffic required during tests.
 
-## Optional GitHub Pages publication
+## GitHub Pages deployment
 
-The owner must approve the exact preview before uploading to a **new** repository. Nothing here changes the user's existing private repositories, website or social profiles. Suggested new repository: `ilyas-portfolio-2027`. Initialize a new local git repository, review files and ensure no private material, authentication credentials or existing customer files are included. GitHub Pages can serve the static build using the included workflow; select **Settings → Pages → Build and deployment → GitHub Actions**. Deploy from the new repository after the owner confirms visibility. Do not pay for hosting.
+The portfolio is published with the included GitHub Actions workflow. Its browser-only demos use fictional example data and neither process real payments nor submit requests to merchants. The separate StockDesk Laravel demo is a local project, not a deployed backend for this portfolio.
+
+To build a local copy, follow the instructions above. For deployment maintenance, use **Settings → Pages → Build and deployment → GitHub Actions**. No paid hosting is required.
